@@ -1,6 +1,11 @@
 <a id="readme-top"></a>
 
 <div align="center">
+  <strong>简体中文</strong> ·
+  <a href="README.en.md"><strong>English</strong></a>
+
+  <br/><br/>
+
   <img src="docs/assets/header.svg" alt="Garmin Health Report — AI-powered health intelligence" width="100%"/>
 
   <br/><br/>
@@ -25,15 +30,37 @@
 
   <br/><br/>
 
-  <a href="#overview"><strong>项目概览</strong></a> ·
-  <a href="#features"><strong>核心功能</strong></a> ·
-  <a href="#data"><strong>数据覆盖</strong></a> ·
-  <a href="#architecture"><strong>工作流程</strong></a> ·
-  <a href="#stack"><strong>技术栈</strong></a> ·
-  <a href="#quickstart"><strong>快速开始</strong></a> ·
-  <a href="#privacy"><strong>隐私安全</strong></a> ·
-  <a href="#contributors"><strong>Contributors</strong></a> ·
-  <a href="#acknowledgements"><strong>致谢</strong></a>
+  <table>
+    <tr>
+      <th width="33%">认识项目</th>
+      <th width="33%">部署与使用</th>
+      <th width="33%">社区与支持</th>
+    </tr>
+    <tr>
+      <td align="center">
+        <a href="#overview">01 · 项目概览</a><br/>
+        <a href="#features">02 · 核心功能</a><br/>
+        <a href="#reports">03 · 报告体系</a><br/>
+        <a href="#data">04 · 数据覆盖</a><br/>
+        <a href="#architecture">05 · 系统架构</a><br/>
+        <a href="#stack">06 · 技术栈</a>
+      </td>
+      <td align="center">
+        <a href="#quickstart">07 · 快速开始</a><br/>
+        <a href="#automation">08 · 自动化推送</a><br/>
+        <a href="#structure">09 · 项目结构</a><br/>
+        <a href="#privacy">10 · 隐私安全</a><br/>
+        <a href="#faq">11 · 常见问题</a>
+      </td>
+      <td align="center">
+        <a href="#contributing">12 · 参与贡献</a><br/>
+        <a href="#contributors">13 · Contributors</a><br/>
+        <a href="#license">14 · License</a><br/>
+        <a href="#acknowledgements">15 · 致谢</a><br/>
+        <a href="Garmin_Health_Report_Technical_Doc.md">技术架构文档 ↗</a>
+      </td>
+    </tr>
+  </table>
 </div>
 
 <br/>
@@ -42,7 +69,9 @@
 > 睡眠、HRV、身体电量、训练负荷与运动表现，不再只是彼此孤立的数字。
 
 <a id="overview"></a>
-## 项目概览
+## 01 · 项目概览
+
+### 01.1 定位｜从 Garmin 原始数据到个人健康智能
 
 **Garmin Health Report 不只是一份自动健康日报，更是一套运行在 Garmin Connect 与多模型 AI 之间的个人健康数据引擎。**
 
@@ -51,7 +80,7 @@
 > **让 Garmin 数据不再只是“记录身体”，而开始真正“解释身体”。**<br/>
 > 从原始数据到健康语义，从单日波动到长期趋势，从看见问题到知道下一步怎么做。
 
-### Garmin 用户不缺数据，缺的是数据背后的答案
+### 01.2 痛点｜Garmin 用户不缺数据，缺的是数据背后的答案
 
 Garmin Connect 记录了海量指标，但数据越多，不代表答案越清晰。真正影响体验的，往往是这些断点：
 
@@ -63,7 +92,7 @@ Garmin Connect 记录了海量指标，但数据越多，不代表答案越清�
 | **通用 AI 建议缺少个人上下文**：泛泛而谈的训练建议，无法对应昨天睡了多久、今天恢复如何 | 用真实 Garmin 数据驱动 Prompt，让每次分析都围绕你的身体与运动记录展开 |
 | **复盘依赖手动整理**：导出、复制、提问、归档，每一步都在消耗坚持记录的动力 | 自动完成采集、分析、保存与飞书交付，让健康复盘成为稳定运行的日常流程 |
 
-### 一套引擎，完成五次价值跃迁
+### 01.3 架构｜一套引擎，完成五次价值跃迁
 
 <div align="center">
   <strong>COLLECT 采集</strong> → <strong>ORGANIZE 组织</strong> → <strong>UNDERSTAND 理解</strong> → <strong>REMEMBER 记忆</strong> → <strong>ACT 行动</strong>
@@ -79,6 +108,8 @@ Garmin Connect 记录了海量指标，但数据越多，不代表答案越清�
 | **个人记忆层** | SQLite 持续沉淀每日指标、运动记录与历史报告，形成可回看的个人基线 | 让每次分析站在历史之上，而不是从零开始 |
 | **行动交付层** | 晨间速报、每日复盘、周期趋势、本地文件与飞书定时推送 | 在正确的时间，把下一步建议送到你面前 |
 
+### 01.4 结果｜把复杂指标收敛为三个清晰答案
+
 最终，你得到的不再是一串需要自己研究的指标，而是三个清晰答案：**我现在怎么样、为什么、接下来怎么做。**
 
 这套引擎通过 `garth` 获取数据，以 YAML 模板组织分析逻辑，以 SQLite 建立个人健康记忆，并通过本地 Web 控制台完成账号连接、历史同步、报告生成、趋势图表、模板编辑、飞书推送和数据管理。
@@ -92,6 +123,8 @@ Garmin Connect 记录了海量指标，但数据越多，不代表答案越清�
   </tr>
 </table>
 
+### 01.5 界面｜所有健康数据，在一个本地控制台汇合
+
 <div align="center">
   <img src="docs/assets/dashboard-preview.svg" alt="Garmin Health Report 控制台界面预览，图中为演示数据" width="100%"/>
   <br/>
@@ -99,7 +132,7 @@ Garmin Connect 记录了海量指标，但数据越多，不代表答案越清�
 </div>
 
 <a id="features"></a>
-## 核心功能
+## 02 · 核心功能
 
 ### 从数据采集到行动建议
 
@@ -124,7 +157,7 @@ Garmin Connect 记录了海量指标，但数据越多，不代表答案越清�
 - **macOS 状态栏**：通过 `rumps` 提供控制面板入口；Flask 服务在后台线程运行。
 
 <a id="reports"></a>
-## 三类报告，对应三个决策时刻
+## 03 · 三类报告，对应三个决策时刻
 
 | 报告 | 主要数据 | 输出重点 | 交付方式 |
 |:---|:---|:---|:---|
@@ -135,7 +168,7 @@ Garmin Connect 记录了海量指标，但数据越多，不代表答案越清�
 > 实际可用指标取决于手表型号、Garmin Connect 数据权限以及当天是否产生对应记录。缺失指标应视为“数据不足”，而不是默认正常。
 
 <a id="data"></a>
-## 健康与运动数据覆盖
+## 04 · 健康与运动数据覆盖
 
 <table>
   <tr>
@@ -171,7 +204,7 @@ Garmin Connect 记录了海量指标，但数据越多，不代表答案越清�
 </table>
 
 <a id="architecture"></a>
-## 工作流程与模块关系
+## 05 · 工作流程与模块关系
 
 ```mermaid
 %%{init: {"theme": "dark", "themeVariables": {"primaryColor": "#131A17", "primaryTextColor": "#EAF5EE", "primaryBorderColor": "#C7F464", "lineColor": "#63E6BE", "secondaryColor": "#151821", "tertiaryColor": "#0B0F0E", "fontFamily": "Inter, Arial"}}}%%
@@ -203,7 +236,7 @@ flowchart LR
 这意味着调整报告风格通常不需要修改 Python 代码；在控制台打开「模板管理」即可编辑。
 
 <a id="stack"></a>
-## 技术栈与项目依赖
+## 06 · 技术栈与项目依赖
 
 | 层级 | 技术 / 服务 | 在项目中的职责 |
 |:---|:---|:---|
@@ -221,7 +254,7 @@ flowchart LR
 | **网络请求** | [Requests](https://requests.readthedocs.io/) | 飞书 Webhook 推送 |
 
 <a id="quickstart"></a>
-## 快速开始
+## 07 · 快速开始
 
 ### 环境要求
 
@@ -319,7 +352,7 @@ app:
 只需配置你实际使用的服务商；可在生成报告时切换已经配置 Key 的模型。
 
 <a id="automation"></a>
-## 飞书同步与定时自动化
+## 08 · 飞书同步与定时自动化
 
 ### 配置飞书机器人
 
@@ -362,10 +395,11 @@ sync:
 </details>
 
 <a id="structure"></a>
-## 项目结构
+## 09 · 项目结构
 
 ```text
 garmin-health-report/
+├── README.md / README.en.md         # 中英文项目首页
 ├── main.py                         # 应用入口、状态栏、Flask 线程与定时任务
 ├── config.yaml                     # 首次启动使用的默认配置模板
 ├── requirements.txt                # Python 依赖
@@ -397,7 +431,7 @@ garmin-health-report/
 ```
 
 <a id="privacy"></a>
-## 数据存储、隐私与安全
+## 10 · 数据存储、隐私与安全
 
 ### 本地数据位置
 
@@ -420,7 +454,7 @@ garmin-health-report/
 > 本项目用于个人健康数据整理与运动恢复参考，不构成医疗诊断、治疗建议或紧急健康预警。如有身体不适或疾病风险，请咨询合格医疗专业人员。
 
 <a id="faq"></a>
-## 常见问题
+## 11 · 常见问题
 
 <details>
 <summary><strong>Garmin 登录失败怎么办？</strong></summary>
@@ -468,7 +502,7 @@ garmin-health-report/
 </details>
 
 <a id="contributing"></a>
-## 参与贡献
+## 12 · 参与贡献
 
 欢迎围绕数据指标、报告模板、模型适配、图表体验、文档与兼容性提出建议或贡献。
 
@@ -489,7 +523,7 @@ garmin-health-report/
 以上是适合社区讨论的方向，不代表已经实现或固定发布计划。
 
 <a id="contributors"></a>
-## Contributors
+## 13 · Contributors
 
 感谢每一位让这个项目变得更好的人。项目由作者本人发起、设计并持续维护，核心贡献者身份与 GitHub 账号保持一致。
 
@@ -517,12 +551,12 @@ garmin-health-report/
 </div>
 
 <a id="license"></a>
-## License
+## 14 · License
 
 当前仓库尚未提供明确的 License 文件，因此**不应默认视为已授权再分发或商业使用**。如果你希望复用代码、发布衍生版本或用于商业场景，请先通过 [GitHub Issues](https://github.com/mcpvp1-macau/garmin-health-report/issues) 联系项目作者。
 
 <a id="acknowledgements"></a>
-## 致谢
+## 15 · 致谢
 
 感谢以下项目、服务与开放生态，让这款个人健康分析工具成为可能：
 
