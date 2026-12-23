@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="600" viewBox="0 0 1600 600" role="img" aria-labelledby="title desc">
+  <title id="title">Garmin Health Report — AI-powered health intelligence</title>
+  <desc id="desc">A premium graphite header with electric green health signals, a recovery dashboard, and the words Garmin Health Report.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#070A0B"/>
+      <stop offset="0.55" stop-color="#0B1011"/>
+      <stop offset="1" stop-color="#111815"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#B9F568" stop-opacity="0.18"/>
+      <stop offset="0.55" stop-color="#63E6BE" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#63E6BE" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="signal" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#63E6BE"/>
+      <stop offset="0.55" stop-color="#C7F464"/>
+      <stop offset="1" stop-color="#F4FFB8"/>
+    </linearGradient>
+    <linearGradient id="panelEdge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#DFFFA0" stop-opacity="0.38"/>
+      <stop offset="0.45" stop-color="#63E6BE" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.04"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="24" stdDeviation="28" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#D7FFE1" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+    <clipPath id="panelClip"><rect x="1010" y="72" width="500" height="456" rx="28"/></clipPath>
+  </defs>
+
+  <rect width="1600" height="600" rx="32" fill="url(#bg)"/>
+  <rect width="1600" height="600" rx="32" fill="url(#grid)"/>
+  <ellipse cx="1320" cy="270" rx="440" ry="420" fill="url(#halo)"/>
+  <path d="M0 528 C260 468 390 592 660 522 C855 472 955 493 1090 548 L1090 600 H0Z" fill="#C7F464" opacity="0.025"/>
+
+  <!-- Brand mark -->
+  <g transform="translate(88 72)">
+    <rect width="48" height="48" rx="14" fill="#C7F464"/>
+    <path d="M8 26h8l4-11 7 22 5-15 3 4h6" fill="none" stroke="#0A0E0D" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="66" y="21" fill="#EAF5EE" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="15" font-weight="700" letter-spacing="2.6">HEALTH INTELLIGENCE</text>
+    <text x="66" y="42" fill="#75847C" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12" letter-spacing="1.8">GARMIN CONNECT × MULTI-MODEL AI</text>
+  </g>
+
+  <!-- Main typography -->
+  <text x="86" y="222" fill="#F4F7F5" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="78" font-weight="800" letter-spacing="-3">GARMIN</text>
+  <text x="86" y="298" fill="url(#signal)" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="78" font-weight="800" letter-spacing="-3">HEALTH REPORT</text>
+  <text x="91" y="353" fill="#E3EBE6" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="25" font-weight="500" letter-spacing="2">让每一次恢复、训练与睡眠，都有清晰的答案。</text>
+  <text x="91" y="391" fill="#84938B" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="16" letter-spacing="0.4">From raw Garmin metrics to focused, actionable daily insights.</text>
+
+  <!-- Feature rail -->
+  <g font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12" font-weight="700" letter-spacing="1.4">
+    <rect x="90" y="438" width="160" height="38" rx="19" fill="#C7F464" fill-opacity="0.08" stroke="#C7F464" stroke-opacity="0.25"/>
+    <circle cx="111" cy="457" r="4" fill="#C7F464"/>
+    <text x="125" y="462" fill="#D8F8AD">DAILY BRIEFING</text>
+    <rect x="264" y="438" width="142" height="38" rx="19" fill="#63E6BE" fill-opacity="0.07" stroke="#63E6BE" stroke-opacity="0.22"/>
+    <circle cx="285" cy="457" r="4" fill="#63E6BE"/>
+    <text x="299" y="462" fill="#9CEBD3">LOCAL-FIRST</text>
+    <rect x="420" y="438" width="172" height="38" rx="19" fill="#FFFFFF" fill-opacity="0.035" stroke="#FFFFFF" stroke-opacity="0.10"/>
+    <circle cx="441" cy="457" r="4" fill="#FF8A6A"/>
+    <text x="455" y="462" fill="#C8D0CB">4 AI PROVIDERS</text>
+  </g>
+
+  <!-- ECG signature -->
+  <path d="M90 520 H220 L239 520 L252 493 L271 547 L292 474 L312 520 H410 L428 510 L446 520 H748" fill="none" stroke="url(#signal)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.8" filter="url(#glow)"/>
+  <text x="748" y="558" fill="#65736B" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="11" text-anchor="end" letter-spacing="2.2">YOUR DATA · YOUR MODEL · YOUR RHYTHM</text>
+
+  <!-- Product instrument -->
+  <g filter="url(#shadow)">
+    <rect x="1010" y="72" width="500" height="456" rx="28" fill="#101615" stroke="url(#panelEdge)" stroke-width="1.4"/>
+  </g>
+  <g clip-path="url(#panelClip)">
+    <rect x="1010" y="72" width="500" height="72" fill="#FFFFFF" opacity="0.018"/>
+    <circle cx="1044" cy="108" r="5" fill="#C7F464"/>
+    <text x="1062" y="113" fill="#C9D4CD" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" font-weight="600" letter-spacing="1">TODAY / RECOVERY</text>
+    <text x="1468" y="113" text-anchor="end" fill="#66736B" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="11" letter-spacing="1.4">AI ANALYSIS READY</text>
+
+    <!-- Recovery ring -->
+    <circle cx="1158" cy="254" r="82" fill="none" stroke="#25302B" stroke-width="12"/>
+    <circle cx="1158" cy="254" r="82" fill="none" stroke="url(#signal)" stroke-width="12" stroke-linecap="round" stroke-dasharray="418 515" transform="rotate(-90 1158 254)"/>
+    <circle cx="1158" cy="254" r="61" fill="#C7F464" opacity="0.025"/>
+    <text x="1158" y="249" text-anchor="middle" fill="#F3F8F4" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="48" font-weight="750">82</text>
+    <text x="1158" y="278" text-anchor="middle" fill="#819087" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="11" font-weight="700" letter-spacing="2">READINESS</text>
+
+    <!-- Key values -->
+    <text x="1300" y="183" fill="#738078" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="11" font-weight="700" letter-spacing="1.5">SLEEP SCORE</text>
+    <text x="1300" y="221" fill="#EAF4ED" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="30" font-weight="700">86</text>
+    <text x="1345" y="220" fill="#C7F464" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12">EXCELLENT</text>
+    <line x1="1300" y1="244" x2="1468" y2="244" stroke="#FFFFFF" stroke-opacity="0.07"/>
+    <text x="1300" y="273" fill="#738078" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="11" font-weight="700" letter-spacing="1.5">HRV / LAST NIGHT</text>
+    <text x="1300" y="311" fill="#EAF4ED" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="30" font-weight="700">64</text>
+    <text x="1345" y="310" fill="#63E6BE" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12">ms · BALANCED</text>
+
+    <!-- Trend plot -->
+    <rect x="1042" y="362" width="436" height="126" rx="18" fill="#080D0B" stroke="#FFFFFF" stroke-opacity="0.055"/>
+    <text x="1064" y="390" fill="#728078" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="10" font-weight="700" letter-spacing="1.5">7-DAY RECOVERY TREND</text>
+    <g stroke="#FFFFFF" stroke-opacity="0.04"><line x1="1064" y1="414" x2="1454" y2="414"/><line x1="1064" y1="443" x2="1454" y2="443"/><line x1="1064" y1="472" x2="1454" y2="472"/></g>
+    <path d="M1064 460 C1090 452 1100 426 1125 434 C1155 445 1168 461 1193 441 C1218 420 1236 405 1260 416 C1290 431 1300 449 1328 427 C1354 407 1369 391 1395 405 C1420 418 1432 402 1454 392" fill="none" stroke="url(#signal)" stroke-width="3" stroke-linecap="round"/>
+    <path d="M1064 460 C1090 452 1100 426 1125 434 C1155 445 1168 461 1193 441 C1218 420 1236 405 1260 416 C1290 431 1300 449 1328 427 C1354 407 1369 391 1395 405 C1420 418 1432 402 1454 392 L1454 480 H1064Z" fill="url(#signal)" opacity="0.06"/>
+    <g fill="#C7F464"><circle cx="1125" cy="434" r="4"/><circle cx="1260" cy="416" r="4"/><circle cx="1395" cy="405" r="4"/><circle cx="1454" cy="392" r="5"/></g>
+  </g>
+  <text x="1510" y="562" text-anchor="end" fill="#526058" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="10" letter-spacing="1.6">ILLUSTRATIVE DATA · NOT MEDICAL ADVICE</text>
+</svg>
