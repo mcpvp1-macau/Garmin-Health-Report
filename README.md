@@ -32,6 +32,7 @@
   <a href="#stack"><strong>技术栈</strong></a> ·
   <a href="#quickstart"><strong>快速开始</strong></a> ·
   <a href="#privacy"><strong>隐私安全</strong></a> ·
+  <a href="#contributors"><strong>Contributors</strong></a> ·
   <a href="#acknowledgements"><strong>致谢</strong></a>
 </div>
 
@@ -43,9 +44,44 @@
 <a id="overview"></a>
 ## 项目概览
 
-**Garmin Health Report** 是一款面向 Garmin 用户的本地优先 AI 健康分析应用。它通过 `garth` 获取 Garmin Connect 数据，以 YAML 模板组织分析逻辑，接入 DeepSeek、Claude、OpenAI 或 Gemini，生成晨间速报、每日健康日报与多周期趋势报告。
+**Garmin Health Report 不只是一份自动健康日报，更是一套运行在 Garmin Connect 与多模型 AI 之间的个人健康数据引擎。**
 
-应用自带本地 Web 控制台：从账号连接、历史同步、报告生成到趋势图表、模板编辑、飞书推送和数据清理，都可以在一个界面完成。
+它把睡眠、HRV、心率、身体电量、压力、训练负荷、体成分与运动明细，从手表里分散、冰冷、难以理解的原始指标，转译成**有上下文、有重点、有趋势，也有行动建议的个人健康洞察**。
+
+> **让 Garmin 数据不再只是“记录身体”，而开始真正“解释身体”。**<br/>
+> 从原始数据到健康语义，从单日波动到长期趋势，从看见问题到知道下一步怎么做。
+
+### Garmin 用户不缺数据，缺的是数据背后的答案
+
+Garmin Connect 记录了海量指标，但数据越多，不代表答案越清晰。真正影响体验的，往往是这些断点：
+
+| 真实痛点 | 数据引擎的解决方式 |
+|:---|:---|
+| **指标彼此分散**：睡眠、HRV、压力和训练记录各看各的，很难拼成完整状态 | 将多维健康与运动数据汇入同一套分析上下文，让指标相互印证 |
+| **数字看得见，意义读不懂**：知道 HRV 是 58，却不知道相对自己的基线意味着什么 | 结合历史数据、指标关系和模板约束，把数值翻译为清晰的健康语言 |
+| **单日截图很多，长期趋势很少**：每天的波动被放大，真正的恢复与负荷变化反而被忽略 | 通过本地健康记忆与 7 / 14 / 30 天趋势，识别持续改善、异常波动与风险信号 |
+| **通用 AI 建议缺少个人上下文**：泛泛而谈的训练建议，无法对应昨天睡了多久、今天恢复如何 | 用真实 Garmin 数据驱动 Prompt，让每次分析都围绕你的身体与运动记录展开 |
+| **复盘依赖手动整理**：导出、复制、提问、归档，每一步都在消耗坚持记录的动力 | 自动完成采集、分析、保存与飞书交付，让健康复盘成为稳定运行的日常流程 |
+
+### 一套引擎，完成五次价值跃迁
+
+<div align="center">
+  <strong>COLLECT 采集</strong> → <strong>ORGANIZE 组织</strong> → <strong>UNDERSTAND 理解</strong> → <strong>REMEMBER 记忆</strong> → <strong>ACT 行动</strong>
+</div>
+
+<br/>
+
+| 引擎层级 | 内部能力 | 最终交付 |
+|:---|:---|:---|
+| **数据感知层** | 通过 `garth` 接入 Garmin Connect，统一采集日常健康、恢复、训练与运动数据 | 把散落的数据变成完整的个人健康输入 |
+| **健康语义层** | 清洗指标、计算体重变化与阶段趋势、整理运动明细，将原始字段映射为模板变量 | 把机器可读的数据变成人可以理解的上下文 |
+| **AI 认知层** | YAML 模板编排分析任务，DeepSeek / Claude / OpenAI / Gemini 按需协同 | 输出有结构、有依据、有关注重点的健康解读 |
+| **个人记忆层** | SQLite 持续沉淀每日指标、运动记录与历史报告，形成可回看的个人基线 | 让每次分析站在历史之上，而不是从零开始 |
+| **行动交付层** | 晨间速报、每日复盘、周期趋势、本地文件与飞书定时推送 | 在正确的时间，把下一步建议送到你面前 |
+
+最终，你得到的不再是一串需要自己研究的指标，而是三个清晰答案：**我现在怎么样、为什么、接下来怎么做。**
+
+这套引擎通过 `garth` 获取数据，以 YAML 模板组织分析逻辑，以 SQLite 建立个人健康记忆，并通过本地 Web 控制台完成账号连接、历史同步、报告生成、趋势图表、模板编辑、飞书推送和数据管理。
 
 <table>
   <tr>
@@ -451,6 +487,34 @@ garmin-health-report/
 - 跨平台桌面入口与依赖整理
 
 以上是适合社区讨论的方向，不代表已经实现或固定发布计划。
+
+<a id="contributors"></a>
+## Contributors
+
+感谢每一位让这个项目变得更好的人。项目由作者本人发起、设计并持续维护，核心贡献者身份与 GitHub 账号保持一致。
+
+<div align="center">
+  <table>
+    <tr>
+      <td align="center" width="220">
+        <a href="https://github.com/mcpvp1-macau">
+          <img src="https://avatars.githubusercontent.com/u/222738179?v=4" width="104" alt="mcpvp1-macau GitHub avatar"/>
+          <br/><br/>
+          <strong>@mcpvp1-macau</strong>
+        </a>
+        <br/>
+        <sub>Creator · Product · Engineering</sub>
+        <br/>
+        <sub>项目作者 · 产品设计 · 开发与维护</sub>
+      </td>
+    </tr>
+  </table>
+  <sub>Contributors 以 GitHub 实际提交记录为准，欢迎更多开发者加入。</sub>
+  <br/><br/>
+  <a href="https://github.com/mcpvp1-macau/garmin-health-report/graphs/contributors">
+    <img src="https://img.shields.io/badge/VIEW%20ALL%20CONTRIBUTORS-111714?style=flat-square&logo=github&logoColor=C7F464" alt="View all contributors"/>
+  </a>
+</div>
 
 <a id="license"></a>
 ## License
