@@ -57,7 +57,7 @@
         <a href="#contributors">13 · Contributors</a><br/>
         <a href="#license">14 · License</a><br/>
         <a href="#acknowledgements">15 · Acknowledgements</a><br/>
-        <a href="Garmin_Health_Report_Technical_Doc.md">Technical Guide · 中文 ↗</a>
+        <a href="Garmin_Health_Report_Technical_Doc.en.md">Technical Guide ↗</a>
       </td>
     </tr>
   </table>
@@ -426,8 +426,9 @@ garmin-health-report/
 │   └── templates/index.html        # Console, charts, settings, and template editor
 │
 ├── docs/assets/                    # README hero and interface preview
-└── Garmin_Health_Report_Technical_Doc.md
-                                    # Detailed architecture, APIs, and development guide
+├── Garmin_Health_Report_Technical_Doc.md
+└── Garmin_Health_Report_Technical_Doc.en.md
+                                    # Chinese and English architecture, API, and development guides
 ```
 
 <a id="privacy"></a>
@@ -511,7 +512,7 @@ Suggestions and contributions are welcome across data metrics, report templates,
 3. Keep changes scoped, and never commit real accounts, API keys, databases, reports, or logs.
 4. Open a Pull Request explaining the motivation, scope of impact, and verification performed.
 
-Before developing further, read the [Technical Architecture Guide · 中文](Garmin_Health_Report_Technical_Doc.md), which covers the lifecycle, core APIs, and module-modification guidance.
+Before developing further, read the [Technical Architecture Guide](Garmin_Health_Report_Technical_Doc.en.md), which covers the lifecycle, core APIs, and module-modification guidance.
 
 ### Directions worth exploring
 

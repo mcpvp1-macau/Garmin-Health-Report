@@ -426,8 +426,9 @@ garmin-health-report/
 │   └── templates/index.html        # 控制台、图表、设置与模板编辑器
 │
 ├── docs/assets/                    # README 头图与界面预览
-└── Garmin_Health_Report_Technical_Doc.md
-                                    # 更详细的架构、API 与二次开发说明
+├── Garmin_Health_Report_Technical_Doc.md
+└── Garmin_Health_Report_Technical_Doc.en.md
+                                    # 中英文架构、API 与二次开发说明
 ```
 
 <a id="privacy"></a>
